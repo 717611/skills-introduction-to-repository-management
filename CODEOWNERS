@@ -1,0 +1,4 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @717611
+/src/backend/database.py      @717611
+/src/backend/routers/auth.py  @717611
